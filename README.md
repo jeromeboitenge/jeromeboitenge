@@ -19,7 +19,7 @@ Full-stack software engineer based in Kigali, Rwanda. I design and develop relia
 
 - **Languages:** JavaScript, TypeScript, Python, Java
 - **Frontend:** React, Next.js, Tailwind CSS
-- **Backend:** Node.js, Express, NestJS
+- **Backend:** Node.js (Express, NestJS), Java (Spring Boot), Python (Django, Flask)
 - **Databases:** MongoDB, PostgreSQL, MySQL, Prisma
 - **Tools & platforms:** Git, Docker, Linux, AWS
 

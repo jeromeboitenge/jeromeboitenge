@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1E5799&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;React+%26+Next.js+Developer;Building+Reliable+Web+Applications"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;React+%26+Next.js+Developer;Building+Reliable+Web+Applications"
     alt="Full-Stack Software Engineer | React and Next.js Developer | Building Reliable Web Applications"
   />
 </p>
@@ -17,14 +17,16 @@ Full-stack software engineer based in Kigali, Rwanda. I design and develop relia
 
 ## Tech Stack
 
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Languages:** JavaScript, TypeScript, Python, Java
+- **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Node.js, Express, NestJS
-- **Databases:** MongoDB, PostgreSQL, MySQL
+- **Databases:** MongoDB, PostgreSQL, MySQL, Prisma
 - **Tools & platforms:** Git, Docker, Linux, AWS
 
 ## Connect
 
-- [Portfolio](https://boitenge.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jerome-nzaramyimana-463b4a411) · [GitHub](https://github.com/jeromeboitenge) · [Email](mailto:boitengejerome@gmail.com)
+- [Portfolio](https://boitenge.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jerome-nzaramyimana-463b4a411) · [GitHub](https://github.com/jeromeboitenge)
+- [Email](mailto:boitengejerome@gmail.com) · [Phone: +250 784 335 539](tel:+250784335539)
 
 <p align="center">
   <img

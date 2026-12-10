@@ -25,8 +25,27 @@ Full-stack software engineer based in Kigali, Rwanda. I design and develop relia
 
 ## Connect
 
-- [Portfolio](https://boitenge.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jerome-nzaramyimana-463b4a411) · [GitHub](https://github.com/jeromeboitenge)
-- [Email](mailto:boitengejerome@gmail.com) · [Phone: +250 784 335 539](tel:+250784335539)
+- [Portfolio](https://www.boitenge.com/) · [LinkedIn](https://www.linkedin.com/in/jerome-nzaramyimana-463b4a411) · [GitHub](https://github.com/jeromeboitenge)
+- [Email](mailto:jeromeboitenge@gmail.com) · [Phone: +250 782 433 539](tel:+250782433539)
+
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/jeromeboitenge/jeromeboitenge/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/jeromeboitenge/jeromeboitenge/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Snake animation eating my GitHub contribution graph"
+      src="https://raw.githubusercontent.com/jeromeboitenge/jeromeboitenge/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
 
 <p align="center">
   <img
